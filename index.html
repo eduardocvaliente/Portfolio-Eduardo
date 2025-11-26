@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="./img/logo-nav.png" type="image">
+    <title>Portfólio | Eduardo Valiente |</title>
+</head>
+
+<body>
+    <div class="particulas"></div>
+
+    <nav class="navegaçao">
+        <ul class="menu">
+            <li>
+                <a href="#inicio" class="menu-link">Início</a>
+            </li>
+            <li>
+                <a href="#sobre" class="menu-link">Sobre</a>
+            </li>
+            <li>
+                <a href="#projetos" class="menu-link">Projetos</a>
+            </li>
+            <li>
+                <a href="#contato" class="menu-link">Contato</a>
+            </li>
+            
+            <div>
+            <li>
+                <a href="https://github.com/eduardocvaliente" target="_blank">
+                    <img src="./img/github.png" alt="github"  class="icone-github">
+                </a>
+            </li>
+            <li>
+                <a href="https://www.instagram.com/eduarducv_/" target="_blank">
+                    <img src="./img/instagram.png" alt="instagram"  class="icone-insta">
+                </a>
+            </li>
+            <li>
+                <a href="https://www.linkedin.com/in/eduardo-valiente/" target="_blank">
+                    <img src="./img/linkedin.png" alt="linkedin"  class="icone-linkedin">
+                </a>
+            </li>
+            </div>
+        </ul>
+    </nav>
+
+    <main class="cabeçalho" id="inicio">
+        <img src="./img/duroca.jpg" class="foto-perfil">
+        <h1 class="titulo-perfil">Olá, eu sou o Eduardo Valiente</h1>
+        <p class="paragrafo-perfil">Desenvolvedor Front End</p>
+    </main>
+
+    <section id="sobre" class="sobre-projetos-contato">
+        <h2 class="sobre-titulo">Sobre Mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">
+                Sou desenvolvedor Front-End. <br>Gosto de transformar ideias em interfaces modernas, funcionais e fáceis de usar. Atualmente trabalho com HTML, CSS e JavaScript, sempre buscando melhorar minhas habilidades e criar projetos que façam a diferença para quem utiliza.
+            </p>
+        </div>
+    </section>
+
+    <section id="projetos" class="sobre-projetos-contato">
+        <h2 class="projetos-titulo">Meus Projetos</h2>
+        <div class="projetos-caixa">
+
+            <a href="https://eduardocvaliente.github.io/Cafeteria/" target="_blank">
+            <div class="projetos-card">
+                <img src="./img/cafeteria.png" alt="cafeteria" class="projetos-imagem">
+                <div class="caixa-texto-projeto">
+                    <h3 class="info-projetos">Cafeteria</h3>
+                    <p class="paragrafo-projetos">Página moderna para apresentar uma cafeteria fictícia, destacando ambiente, produtos e a experiência oferecida. </p>
+                </div>
+            </div>
+            </a>
+
+            <a href="https://eduardocvaliente.github.io/Projeto-JokenPo/" target="_blank">
+            <div class="projetos-card">
+                <img src="./img/jokenpo.png" alt="jokenpo" class="projetos-imagem">
+                <div class="caixa-texto-projeto">
+                    <h3 class="info-projetos">JokenPô</h3>
+                    <p class="paragrafo-projetos">Esse é um jogo de Jokenpô onde o usuário escolhe entre pedra, papel ou tesoura, e o sistema sorteia a jogada da máquina. </p>
+                </div>
+            </div>
+            </a>
+
+            <a href="https://eduardocvaliente.github.io/Conversor-de-Moedas/" target="_blank">
+            <div class="projetos-card">
+                <img src="./img/conversor-moeda.png" alt="conversor" class="projetos-imagem">
+                <div class="caixa-texto-projeto">
+                    <h3 class="info-projetos">Conversor de Moeda</h3>
+                    <p class="paragrafo-projetos">Conversor de moedas onde o usuário escolhe a moeda de origem, a moeda de destino e o valor que deseja converter.</p>
+                </div>
+            </div>
+            </a>
+
+            <a href="https://eduardocvaliente.github.io/Projeto-Sorteios/" target="_blank">
+            <div class="projetos-card">
+                <img src="./img/sorteio.png" alt="sorteio" class="projetos-imagem">
+                <div class="caixa-texto-projeto">
+                    <h3 class="info-projetos">Sorteio</h3>
+                    <p class="paragrafo-projetos">Site de sorteio onde o usuário pode adicionar nomes ou números e, com um clique, o sistema escolhe um ganhador aleatoriamente.</p>
+                </div>
+            </div>
+            </a>
+
+            <a href="https://eduardocvaliente.github.io/Projeto-Cronometro/" target="_blank">
+            <div class="projetos-card">
+                <img src="./img/cronometro.png" alt="cronometro" class="projetos-imagem">
+                <div class="caixa-texto-projeto">
+                    <h3 class="info-projetos">Cronômetro</h3>
+                    <p class="paragrafo-projetos">Um cronômetro simples e fácil de usar, onde você pode iniciar, pausar e zerar o tempo. Ele foi feito com HTML, CSS e JavaScript e funciona direto no navegador. </p>
+                </div>
+            </div>
+            </a>
+
+        </div>
+    </section>
+
+    <section id="contato" class="sobre-projetos-contato">
+        <h2 class="contato-titulo">Entre em Contato</h2>
+
+        <form class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
+            <div class="grupo-form">
+                <input class="campo-form" placeholder="Nome" id="nome">
+            </div>
+
+            <div class="grupo-form">
+                <textarea id="mensagem" class="campo-form" rows="5" placeholder="Digite sua mensagem"></textarea>
+            </div>
+
+            <button type="submit" class="botao-form">Enviar WhatsApp</button>
+        </form>
+
+    </section>
+
+</body>
+
+<script src="script.js"></script>
+
+</html>
